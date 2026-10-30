@@ -1,0 +1,4 @@
+group,n_catchments,n_zone_with_data,n_excluded,excluded_catchments,pbias_q1,pbias_q3,pbias_iqr,pbias_iqr_half_pct
+upper,6,7,1,15016,-29.3382,-18.3396,10.9985,5.4993
+middle,7,7,0,,-18.4809,-8.6754,9.8055,4.9027
+lower,6,6,0,,-14.394,-3.1944,11.1996,5.5998

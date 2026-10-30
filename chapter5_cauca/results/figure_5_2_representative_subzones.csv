@@ -1,0 +1,4 @@
+zone,szh,profile_rmse,n_subzones_in_zone
+upper,2604,0.095,6
+middle,2612,0.0388,24
+lower,2625,0.0378,3

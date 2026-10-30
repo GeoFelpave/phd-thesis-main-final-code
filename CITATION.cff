@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the thesis below."
+title: "Code for: Assessing Water Security and Human Vulnerability in Data-Scarce Catchments"
+type: software
+authors:
+  - family-names: "Velasquez"
+    given-names: "Luis Felipe P"
+    affiliation: "Newcastle University"
+    # orcid: TBC
+repository-code: "https://github.com/GeoFelpave/phd-thesis-main-final-code"
+license: MIT
+version: "1.0.0"
+keywords:
+  - hydrology
+  - SHETRAN
+  - uncalibrated modelling
+  - Earth observation
+  - Open Data Cube
+  - water security
+  - vulnerability
+  - Cauca
+  - Colombia
+preferred-citation:
+  type: thesis
+  thesis-type: "PhD thesis"
+  title: "Assessing Water Security and Human Vulnerability in Data-Scarce Catchments"
+  authors:
+    - family-names: "Velasquez"
+      given-names: "Luis Felipe P"
+  institution:
+    name: "Newcastle University"
+  month: 10
+  year: 2026

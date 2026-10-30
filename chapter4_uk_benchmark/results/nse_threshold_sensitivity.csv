@@ -1,0 +1,4 @@
+nse_threshold,n_catchments,n_pass,pct_pass,n_pass_ranking_correct,pct_pass_ranking_correct,n_excluded,n_excluded_but_ranking_correct,excluded_but_ranking_correct
+0.3,20,16,80.0,13,81.25,4,2,12001;12002
+0.4,20,12,60.0,9,75.0,8,6,11001;12001;12002;15012;6007;8006
+0.5,20,6,30.0,4,66.6667,14,11,11001;12001;12002;15006;15012;18003;21009;21021;6007;8006;85001

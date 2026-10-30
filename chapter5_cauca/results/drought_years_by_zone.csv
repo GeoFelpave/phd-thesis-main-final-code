@@ -1,0 +1,4 @@
+group,n_years,threshold_m3s,n_drought_years,drought_years,pct_of_record,min_year,min_year_pct_of_mean,n_first_half,n_second_half,first_half_years,second_half_years,direction
+Upper Cauca,31,29.305,0,(none),0.0,2020,81.0,0,0,1990-2004,2005-2020,unchanged
+Middle Cauca,31,28.448,2,"2018, 2019",6.5,2019,71.8,0,2,1990-2004,2005-2020,increased
+Lower Cauca,31,157.925,3,"2017, 2018, 2019",9.7,2019,63.1,0,3,1990-2004,2005-2020,increased

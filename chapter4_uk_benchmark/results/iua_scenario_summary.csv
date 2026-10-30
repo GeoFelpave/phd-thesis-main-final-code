@@ -1,0 +1,3 @@
+scenario,n_catchments,spearman_rho,p_value,tercile_success_pct,n_tercile_misclassified,misclassified_catchments,s_bias_median_pct,s_bias_min_pct,s_bias_max_pct,n_s_overestimated,n_s_underestimated,mean_abs_rank_shift,max_abs_rank_shift
+ano_medio,20,0.9684,0.0,90.0,2,"15016,54005",-16.7323,-47.9567,-1.6757,0,20,1.0,3.0
+ano_seco,20,0.9609,0.0,80.0,4,"15007,15016,18011,55023",48.6301,13.169,109.2294,20,0,1.4,3.0

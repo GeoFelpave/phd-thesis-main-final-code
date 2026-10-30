@@ -1,0 +1,19 @@
+name: era5_reanalysis_et_daily
+description: ERA5-Land is a reanalysis dataset providing a consistent view of the evolution of land variables over several decades at an enhanced resolution compared to ERA5. ERA5-Land has been produced by replaying the land component of the ECMWF ERA5 climate reanalysis. Reanalysis combines model data with observations from across the world into a globally complete and consistent dataset using the laws of physics. Reanalysis produces data that goes several decades back in time, providing an accurate description of the climate of the past. This dataset includes the daily total evapotranspiration as available on CDS. The ERA5 product is provided under a free of charge, worldwide, non-exclusive, royalty free and perpetual license. See https://apps.ecmwf.int/datasets/licences/copernicus/ for additional information.
+metadata_type: eo3
+
+metadata:
+  product:
+    name: era5_reanalysis_et_daily
+
+storage:
+  crs: EPSG:4326
+  resolution:
+    longitude: 0.10000000074505806
+    latitude: -0.10000000074505806
+
+measurements:
+  - name: total_evapotranspiration
+    dtype: float32
+    nodata: -9999
+    units: "mm"

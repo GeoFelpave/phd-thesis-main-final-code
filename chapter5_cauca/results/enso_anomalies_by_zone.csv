@@ -1,0 +1,13 @@
+group,phase,event,expected_direction,anomaly_pct,sign_as_expected,record_mean_m3s,note,uncertainty_q1_pct,uncertainty_q3_pct,uncertainty_n_catchments,uncertainty_computable,uncertainty_label
+Upper Cauca,el_nino,1997-1998,decrease,4.55,False,36.632,"mean of 1997, 1998",-29.3382,-18.3396,6,True,"-29.34% to -18.34% (PBIAS IQR, n=6)"
+Upper Cauca,el_nino,2015-2016,decrease,-10.86,True,36.632,"mean of 2015, 2016",-29.3382,-18.3396,6,True,"-29.34% to -18.34% (PBIAS IQR, n=6)"
+Upper Cauca,la_nina,1999-2000,increase,23.37,True,36.632,"mean of 1999, 2000",-29.3382,-18.3396,6,True,"-29.34% to -18.34% (PBIAS IQR, n=6)"
+Upper Cauca,la_nina,2010-2011,increase,19.32,True,36.632,"mean of 2010, 2011",-29.3382,-18.3396,6,True,"-29.34% to -18.34% (PBIAS IQR, n=6)"
+Middle Cauca,el_nino,1997-1998,decrease,5.02,False,35.559,"mean of 1997, 1998",-18.4809,-8.6754,7,True,"-18.48% to -8.68% (PBIAS IQR, n=7)"
+Middle Cauca,el_nino,2015-2016,decrease,-14.26,True,35.559,"mean of 2015, 2016",-18.4809,-8.6754,7,True,"-18.48% to -8.68% (PBIAS IQR, n=7)"
+Middle Cauca,la_nina,1999-2000,increase,22.39,True,35.559,"mean of 1999, 2000",-18.4809,-8.6754,7,True,"-18.48% to -8.68% (PBIAS IQR, n=7)"
+Middle Cauca,la_nina,2010-2011,increase,20.8,True,35.559,"mean of 2010, 2011",-18.4809,-8.6754,7,True,"-18.48% to -8.68% (PBIAS IQR, n=7)"
+Lower Cauca,el_nino,1997-1998,decrease,-7.09,True,197.406,"mean of 1997, 1998",-14.394,-3.1944,6,True,"-14.39% to -3.19% (PBIAS IQR, n=6)"
+Lower Cauca,el_nino,2015-2016,decrease,-9.46,True,197.406,"mean of 2015, 2016",-14.394,-3.1944,6,True,"-14.39% to -3.19% (PBIAS IQR, n=6)"
+Lower Cauca,la_nina,1999-2000,increase,3.55,True,197.406,"mean of 1999, 2000",-14.394,-3.1944,6,True,"-14.39% to -3.19% (PBIAS IQR, n=6)"
+Lower Cauca,la_nina,2010-2011,increase,30.35,True,197.406,"mean of 2010, 2011",-14.394,-3.1944,6,True,"-14.39% to -3.19% (PBIAS IQR, n=6)"

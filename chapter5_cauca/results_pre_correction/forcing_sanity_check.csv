@@ -1,0 +1,5 @@
+code,name,szh,zone,obs_over_sim,p_model_mm_yr,q_observed_mm_yr,runoff_coef_observed_vs_model_rainfall,literature_runoff_coef,et_implied_if_rainfall_correct_mm_yr,et_model_mm_yr,implied_et_over_model_et,physically_possible,p_implied_by_observed_runoff_mm_yr,rainfall_overestimate_factor,p_implied_within_documented_range,documented_p_mm_yr
+26057040,TIMBA,2605,upper,0.4955,4129.0,1547.0,0.3747,0.67,2582.0,1009.0,2.56,False,2556.0,1.616,True,2000-4000
+26017060,PUENTE ARAGON  - AUT,2601,upper,0.5245,2981.0,1046.0,0.3507,0.67,1936.0,991.0,1.95,False,2036.0,1.464,True,2000-4000
+26017020,JULUMITO,2601,upper,0.4557,2981.0,908.0,0.3047,0.67,2073.0,991.0,2.09,False,1899.0,1.57,False,2000-4000
+26017030,BOCATOMA-FLORIDA,2601,upper,0.3481,2981.0,694.0,0.2328,0.67,2287.0,991.0,2.31,False,1685.0,1.77,False,2000-4000

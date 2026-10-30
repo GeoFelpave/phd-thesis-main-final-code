@@ -1,0 +1,10 @@
+metric,characteristic,pearson_r,p_value,n,note
+nse,area_km2,0.2782,0.235,20,
+nse,slope_pct,-0.6458,0.0021,20,
+nse,bfihost,0.4831,0.0309,20,
+nse,landcover_arable_pct,0.513,0.0207,20,
+abs_error,area_km2,-0.2623,0.2639,20,
+abs_error,slope_pct,0.5401,0.014,20,
+abs_error,bfihost,-0.2568,0.2744,20,
+abs_error,landcover_arable_pct,-0.4056,0.076,20,
+nse,bfi_overestimate,-0.5523,0.0116,20,"model diagnostic, not plotted in Figure 4.3"

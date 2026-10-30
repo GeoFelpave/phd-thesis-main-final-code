@@ -1,0 +1,15 @@
+[project]
+name = "python-ch4"
+version = "0.1.0"
+description = "Chapter 4 analysis scripts — uncalibrated SHETRAN benchmarked against 20 UK catchments"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "bokeh>=3.10.0",
+    "click>=8.5.0",
+    "hydroerr==1.24",
+    "numpy>=2.5.2",
+    "pandas>=3.0.5",
+    "scipy>=1.18.1",
+    "selenium>=4.48.0",
+]

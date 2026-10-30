@@ -1,0 +1,4 @@
+zone,n_subzones_modelled,literature_runoff_coef,literature_q_spec_l_s_km2,literature_p_mm_yr,modelled_q_spec_l_s_km2,q_spec_ratio,consistent_with_literature,modelled_runoff_coef,runoff_coef_difference
+Upper Cauca,6,0.67,60,2000-4000,36.1,0.6,True,0.537,-0.133
+Middle Cauca,24,0.57,35,1500-2000,35.9,1.03,True,0.544,-0.026
+Lower Cauca,3,0.42,25,1200-1800,71.3,2.85,False,0.659,0.239

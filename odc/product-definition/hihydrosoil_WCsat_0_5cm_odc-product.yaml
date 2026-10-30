@@ -1,0 +1,19 @@
+name: hihydrosoil_WCsat_0_5cm
+description: HiHydrosils is a database developed by FutureWater containing soil hydraulic properties to support hydrological modeling. See here for more information https://www.futurewater.eu/projects/hihydrosoil/
+metadata_type: eo3
+
+metadata:
+  product:
+    name: hihydrosoil_WCsat_0_5cm
+
+storage:
+  crs: EPSG:4326
+  resolution:
+    longitude: 0.002276188236165419855
+    latitude: -0.002276188236165419855
+
+measurements:
+  - name: WCsat
+    dtype: float32
+    nodata: -9999
+    units: "unitless"

@@ -1,0 +1,4 @@
+zone,ideam_codes,n_subzones,area_km2,documented_elevation_m,documented_rainfall_mm_yr,n_subzones_modelled,modelled_area_km2,observed_elevation_m,observed_mean_elevation_m,dominant_land_cover,dominant_land_cover_pct
+Upper Cauca,2601-2606,6,6093.0,1000-4800,2000-4000,6,6095.0,954-4587,2119.0,Forest,71.4
+Middle Cauca,"2607-2619, 2622, 2627-2637",25,24401.0,500-1500,1500-2000,24,23766.0,548-5215,1725.0,Forest,62.8
+Lower Cauca,"2620-2621, 2624-2626",5,15277.0,200-800,1200-1800,3,8305.0,17-2974,372.0,Forest,62.0

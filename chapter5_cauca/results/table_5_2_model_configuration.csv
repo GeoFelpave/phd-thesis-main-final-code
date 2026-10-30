@@ -1,0 +1,19 @@
+parameter,value,source
+Model domain,IDEAM Zona Hidrográfica 26 (Cauca),chapter3.tex study area; IDEAM2013_zonificacion
+Total domain area,"45,771 km2 (36 subzones, codes 2601-2637, 2623 unassigned)",Summed AREA_HA over the 36-subzone IDEAM layer
+Horizontal grid,500 m x 500 m,LibraryFile grids (_mask.txt cellsize)
+Spatial decomposition,33 independent per-subzone SHETRAN runs (of 36); no routing between subzones,"One LibraryFile.xml, grid set and outlet per subzone"
+Temporal resolution,regular timestep 1.0 h; discharge output 24.0 h,LibraryFile RegularTimestep / SimulatedDischargeTimestep
+Simulation period (as run),"1980-01-01 to 2020-12-31 (14,975 daily discharge steps)",LibraryFile StartYear/EndYear; discharge CSV first and last rows
+Analysis period (this chapter),"1990-01-01 to 2021-01-01 (11,322 daily steps)",Analysis window applied after loading the full simulated series
+Warm-up period,1980-01-01 to 1990-01-01 discarded as warm-up,First ten simulated years discarded; the period is read from the delivered files rather than assumed
+Initial conditions,0,LibraryFile InitialConditions
+Soil column,"7 layers; bases at 0.05, 0.15, 0.3, 0.6, 1.0, 2.0, 20.0 m",LibraryFile SoilDetail DepthAtLayerBase
+Soil parameterisation,"per-cell-per-layer van Genuchten sets (7 layers, 14,147-98,560 parameter rows per subzone, assigned from continuous pedotransfer functions rather than by classification into soil types)","LibraryFile SoilProperty/SoilDetail, read per subzone"
+Vegetation classes,"6: Arable, BareGround, GrassParamo, Forest, FloodedVegetation, Urban",LibraryFile VegetationDetail
+Channel network,channel initiation in three configurations: 2 accumulated grid squares with a 0.5 m minimum drop (26 subzones); 10 accumulated grid squares with a 0.1 m minimum drop (4 subzones); and 10 accumulated grid squares with a 0.5 m minimum drop (3 subzones),"LibraryFile, read per subzone. 26 of 33 at the default RGSA=2 / drop=0.5 m; the remainder were coarsened during input preparation: SZH 2608 (RGSA=10, drop=0.1 m), SZH 2612 (RGSA=10, drop=0.1 m), SZH 2624 (RGSA=10, drop=0.5 m), SZH 2625 (RGSA=10, drop=0.5 m), SZH 2626 (RGSA=10, drop=0.5 m), SZH 2630 (RGSA=10, drop=0.1 m), SZH 2637 (RGSA=10, drop=0.1 m). These are annotated, not excluded"
+Groundwater,single unconfined aquifer layer,Chapter 3 model configuration
+ERA5-Land precipitation correction,"CHIRPS-anchored multiplicative linear scaling, per elevation band x calendar month. Measured multipliers 0.02-2.17 (cell-weighted mean 0.49); predominantly downward, but 60 of 1,966 band-months exceed 1, so the correction changes sign across the basin. Uncapped.",measured from *_total_precipitation_*.csv against its .premanz.bak (precip_correction_measured.csv). The Manz upward factors (x1.12/x1.15/x1.18) were withdrawn
+Snowmelt method,"degree-day, factor 0.0002 mm/s/degC",LibraryFile SnowmeltDegreeDayFactor; chapter3.tex
+Snowmelt module state,"inert: Snow_Storage is zero at every timestep in all 33 subzones (MaxTemp and MinTemp point at the same mean-temperature file, so there is no diurnal range to drive melt)",Snow_Storage in the mass balance; MaxTemp/MinTemp series in the LibraryFile
+Aquifer flow,zero throughout: Cumulative_Aquifer_Flow is 0.000 in all 33 subzones,Cumulative_Aquifer_Flow in the mass balance

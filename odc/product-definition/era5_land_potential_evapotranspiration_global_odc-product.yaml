@@ -1,0 +1,19 @@
+name: era5_reanalysis_pet_daily
+description: Hourly potential evapotranspiration (PET) product derived from using FAO's Penman-Monteith formulation with hourly climate variables from ERA5-Land. This dataset covers the time period 1981-present at 0.1 degs spatial resolution over the global land area.
+metadata_type: eo3
+
+metadata:
+  product:
+    name: era5_reanalysis_pet_daily
+
+storage:
+  crs: EPSG:4326
+  resolution:
+    longitude: 0.10000000074505806
+    latitude: -0.10000000074505806
+
+measurements:
+  - name: potential_evapotranspiration
+    dtype: float32
+    nodata: -9999
+    units: "mm"

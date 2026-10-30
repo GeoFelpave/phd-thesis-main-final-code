@@ -1,0 +1,18 @@
+[project]
+name = "python-ch5"
+version = "0.1.0"
+description = "Chapter 5 analysis scripts: uncalibrated SHETRAN applied to the Cauca basin, Colombia"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "bokeh>=3.10.0",
+    "click>=8.5.0",
+    "h5py>=3.16.0",
+    "hydroerr==1.24",
+    "numpy>=2.5.3",
+    "pandas>=3.0.6",
+    "pymannkendall>=1.4.3",
+    "pyshp>=3.1.6",
+    "scipy>=1.18.1",
+    "selenium>=4.49.0",
+]

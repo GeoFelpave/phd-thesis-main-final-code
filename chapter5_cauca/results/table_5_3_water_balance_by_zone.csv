@@ -1,0 +1,4 @@
+zone,n_subzones_modelled,documented_p_mm_yr,documented_runoff_coef,uncertainty_q1_pct,uncertainty_q3_pct,uncertainty_n_catchments,uncertainty_computable,uncertainty_label,p_mm_yr,et_mm_yr,q_mm_yr,storage_change_mm_yr,runoff_coef,et_over_p,q_spec_l_s_km2,p_ratio_to_documented,climatology_consistent,note
+Upper Cauca,6,2000-4000,0.67,-29.3382,-18.3396,6,True,"-29.34% to -18.34% (PBIAS IQR, n=6)",2053.0,917.0,1138.0,-1.9,0.554,0.447,36.1,0.684,False,area-weighted over 6 of 6 subzones
+Middle Cauca,24,1500-2000,0.57,-18.4809,-8.6754,7,True,"-18.48% to -8.68% (PBIAS IQR, n=7)",2032.0,903.0,1133.0,-2.9,0.557,0.444,35.9,1.161,False,area-weighted over 24 of 25 subzones
+Lower Cauca,3,1200-1800,0.42,-14.394,-3.1944,6,True,"-14.39% to -3.19% (PBIAS IQR, n=6)",3413.0,1166.0,2250.0,-1.4,0.659,0.342,71.3,2.276,False,area-weighted over 3 of 5 subzones

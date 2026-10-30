@@ -1,0 +1,59 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+~$*
+*.swp
+.vscode/
+.idea/
+
+# AI / working notes (not research outputs)
+CLAUDE.md
+.claude/
+*_Handoff.md
+*Assembly_Guide*.md
+*Session_Prompt*.md
+*Writing_Guide*.md
+*Collaboration_Context*.md
+
+# Large or non-redistributable data (see DATA_AVAILABILITY.md)
+catchment_selection/data/discharge_data.pkl
+catchment_selection/data/*.tif
+catchment_selection/data/uk_descriptors.csv
+catchment_selection/data/uk_filtered_catchments.csv
+catchment_selection/data/uk_signatures.csv
+catchment_selection/data/*.shp
+catchment_selection/data/*.shx
+catchment_selection/data/*.dbf
+catchment_selection/data/*.prj
+catchment_selection/data/*.cpg
+catchment_selection/data/*.qmd
+catchment_selection/data/*.xlsx
+*.nc
+*.tif
+*.tiff
+*.h5
+*.hdf5
+*.zip
+*.exe
+*.dll
+
+# Regenerated script outputs
+**/plots/
+
+# External inputs (documented in data/README.md, not redistributed)
+data/external/
+
+# Credentials (never commit)
+client_secret*.json
+.cdsapirc
+*.pem
+.env
+
+# Personal notes (not published)
+AI_USE.md

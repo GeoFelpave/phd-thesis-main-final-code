@@ -1,0 +1,5 @@
+szh,zone,code,name,snap_element,snap_km_from_gauge,flow_fraction_of_outlet,model_outlet_mean_m3s,m_above_subzone_outlet,completeness_pct,n_overlapping_days,date_start,date_end,obs_mean_m3s,sim_mean_m3s,pbias_pct,nse,kge_2012,pearson_r,rmse,obs_q95_m3s,sim_q95_m3s,low_flow_month_obs,low_flow_month_sim,low_flow_month_diff,timing_within_1_month,monthly_mean_r2
+2605,upper,26057040,TIMBA,484,0.679,0.8851,49.355,45.0,89.4,10119,1990-01-01,2019-05-25,22.099,44.602,101.83,-12.65,-0.4347,0.2504,49.023,5.477,16.701,8,8,0,True,0.5131
+2601,upper,26017060,PUENTE ARAGON  - AUT,258,0.79,0.258,54.355,1582.0,85.0,9622,1990-01-01,2020-05-07,7.562,14.418,90.66,-4.104,-0.3991,-0.0621,16.741,1.9,4.968,1,8,5,False,0.5005
+2601,upper,26017020,JULUMITO,1331,0.716,0.7907,54.355,270.0,52.5,5948,1990-01-01,2006-12-31,19.372,42.513,119.46,-8.6608,-0.4005,0.2971,39.709,5.824,18.317,9,8,1,True,0.0008
+2601,upper,26017030,BOCATOMA-FLORIDA,1057,0.968,0.6046,54.355,604.0,32.8,3709,1999-01-01,2009-12-31,11.548,33.173,187.26,-36.3346,-1.1336,0.2267,33.537,5.96,14.076,9,8,1,True,0.0983

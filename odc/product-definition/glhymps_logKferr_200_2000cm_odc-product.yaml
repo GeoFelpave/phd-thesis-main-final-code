@@ -1,0 +1,19 @@
+name: ghlymps_logKferr_200_2000cm
+description: GLobal HYdrogeology MaPS (GLHYMPS) of permeability and porosity (version 2.0)
+metadata_type: eo3
+
+metadata:
+  product:
+    name: ghlymps_logKferr_200_2000cm
+
+storage:
+  crs: EPSG:4326
+  resolution:
+    longitude: 0.002276188236165419855
+    latitude: -0.002276188236165419855
+
+measurements:
+  - name: logKferr
+    dtype: float32
+    nodata: -9999
+    units: "unitless"
